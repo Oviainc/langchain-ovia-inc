@@ -1,6 +1,6 @@
 ![Ovia Inc — LangChain logo, from the upstream repository's own assets](.github/images/logo-dark.svg)
 
-## Ovia Inc — LangChain fork
+## Ovia Inc LangChain fork
 
 This repository is a fork of [langchain-ai/langchain](https://github.com/langchain-ai/langchain), held in the Ovia Inc collection for evaluation. Modifications by Ovia Inc: this header (Ovia section, story, and reference note), added November 2026 as part of the import pass that widened the collection beyond the weekly digest. Upstream code and content are otherwise unchanged from the fork point, except where a later commit says so. All credit for the project belongs to the upstream authors and contributors; the licence is MIT, as recorded in the upstream repository.
 
@@ -10,14 +10,26 @@ LangChain is a framework for building agents and LLM-powered applications. It ch
 
 ### Story
 
-LangChain grew from a component library for LLM applications into what its own README now calls "the agent engineering platform" — the framework layer underneath a large share of the agent tooling built since. The collection already held the LangGraph fork, the graph-orchestration framework built on LangChain, along with CrewAI and AutoGen on the same shelf. The base framework itself was the missing piece: evaluation notes on the orchestration layer kept pointing back at the components, model interfaces, and integration surface defined here. We forked langchain-ai/langchain in November 2026 to close that gap, so the frameworks shelf reads as a stack — components and integrations at the base, graph orchestration above them, crew and conversation frameworks beside them.
+LangChain grew from a component library for LLM applications into what its own README now calls "the agent engineering platform": the framework layer underneath a large share of the agent tooling built since. The collection already held the LangGraph fork, the graph-orchestration framework built on LangChain, along with CrewAI and AutoGen on the same shelf. The base framework itself was the missing piece: evaluation notes on the orchestration layer kept pointing back at the components, model interfaces, and integration surface defined here. We forked langchain-ai/langchain in November 2026 to close that gap, so the frameworks shelf reads as a stack: components and integrations at the base, graph orchestration above them, crew and conversation frameworks beside them.
 
 ### What we evaluate
 
 - The component model: how model interfaces, tools, and integrations compose, and where the seams sit for swapping providers.
-- The relationship between the base framework and LangGraph — when plain chaining suffices and when graph control earns its complexity.
+- The relationship between the base framework and LangGraph: when plain chaining suffices and when graph control earns its complexity.
 - Deep Agents as the higher-level pattern layer: planning, sub-agents, and filesystem use as built-in capabilities.
 - Fit against the crew and conversation frameworks already on the shelf, on the same evaluation workloads.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines. LangChain est un cadre pour construire des agents et des applications alimentées par les grands modèles de langage, en reliant des composants interopérables et des intégrations tierces. Nous évaluons la base du cadre, son modèle de composants, ses interfaces de modèles et sa surface d'intégration, en regard du graphe d'orchestration LangGraph et des autres cadres déjà présents sur l'étagère. Le crédit du projet revient aux auteurs en amont et la licence MIT est préservée.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio. LangChain es un marco para construir agentes y aplicaciones impulsadas por grandes modelos de lenguaje, enlazando componentes interoperables e integraciones de terceros. Evaluamos la base del marco, su modelo de componentes, sus interfaces de modelos y su superficie de integración, frente al grafo de orquestación LangGraph y los demás marcos ya presentes en el estante. El crédito del proyecto corresponde a los autores originales y se conserva la licencia MIT.
+
+### Modifications and sync
+
+Ovia modifications are documentation only: this header, first added in November 2026 as part of the import pass, and expanded on December 2, 2026 with the French and Spanish editions above and this note, with the added prose cleaned of em dashes outside the mandated picture prefix. A sync was not applied in this pass; the exact ahead and behind count was not verified in this run, because the public compare endpoint returned a rate limit response on December 2, 2026, and a reviewed sync is the recommendation.
 
 ---
 
